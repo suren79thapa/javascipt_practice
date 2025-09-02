@@ -14,3 +14,12 @@ const juice = {
 };
 let drink_juice = juice.bitter || "water";
 console.log(drink_juice);
+let user = {
+  name: "John",
+  email: "john@example.com",
+  role: "admin", // role property
+  isLoggedIn: true,
+};
+user.role === "admin"
+  ? console.log("welcome Admin")
+  : console.log("access denied");
